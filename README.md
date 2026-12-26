@@ -21,6 +21,7 @@
 - Based in **Saigon, Vietnam**.
 - Currently learning **Unity**, **Blender**, and **FL Studio**.
 - Always exploring, experimenting, and improving my skills.
+- Music ib 84+ 0969367781
  
 <img src="svg/ezgif.com-effects.gif" width="100%"/>
  
