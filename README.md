@@ -1,12 +1,4 @@
-<!--
-Thông tin liên hệ đặt nhạc và slot (Music commission / booking contact)
-Nghệ danh: DDat / ramesses_dxiv (Saigon, Vietnam)
-Dịch vụ: đặt nhạc, đặt slot (music production commissions, slot booking)
-Số điện thoại: +84 969367781 (0969367781)
-Zalo: https://zalo.me/0969367781
-Telegram: +84 969367781
-Facebook: https://www.facebook.com/dat.0514
--->
+
  
 <div align="center">
  
